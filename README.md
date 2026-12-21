@@ -3,17 +3,17 @@
 Google Play 組織ウェブサイト確認に利用するための、Cloudflare Pages向け静的サイトです。
 
 ## 構成
-- \`index.html\`: 会社案内・企業理念・事業紹介・会社概要・問い合わせ導線
-- \`privacy.html\`: この静的サイト専用のプライバシーポリシー
-- \`styles.css\`: PC/スマートフォン対応スタイル
-- \`favicon.svg\`: サイトアイコン
-- \`robots.txt\`: 検索エンジン向け設定
-- \`404.html\`: 存在しないURLの案内
+- `index.html`: 会社案内・企業理念・事業紹介・会社概要・問い合わせ導線
+- `privacy.html`: この静的サイト専用のプライバシーポリシー
+- `styles.css`: PC/スマートフォン対応スタイル
+- `favicon.svg`: サイトアイコン
+- `robots.txt`: 検索エンジン向け設定
+- `404.html`: 存在しないURLの案内
 
 ## 公開構成
-- 既存の \`https://nico-official.com/\` は変更しない。
-- 問い合わせ導線は既存公式サイトの \`https://nico-official.com/contact/\` を開く。
-- Cloudflare Pagesの新規プロジェクト候補名：\`nicofactory-company-web\`（名前の空き状況は未確認）。
+- 既存の `https://nico-official.com/` は変更しない。
+- 問い合わせ導線は既存公式サイトの `https://nico-official.com/contact/` を開く。
+- Cloudflare Pagesの新規プロジェクト候補名：`nicofactory-company-web`（名前の空き状況は未確認）。
 - ビルドコマンド不要。静的ファイルをそのまま配信する構成。
 - Search Consoleの確認metaタグ・確認ファイルは、Googleから実際に発行された値を受領後に追加する。
 
@@ -24,7 +24,7 @@ Google Play 組織ウェブサイト確認に利用するための、Cloudflare 
 4. Cloudflare Pagesへの初回公開、公開URLの外部到達確認、Search Console所有権確認は未実施。
 
 ## 変更禁止範囲
-- 既存 \`nico-official.com\` のWordPress・DNS・既存ページは変更しない。
+- 既存 `nico-official.com` のWordPress・DNS・既存ページは変更しない。
 - Play ConsoleのURL変更・ウェブサイト確認・審査提出は行わない。
 - アプリ用プライバシーポリシーやData Safetyの代替として使用しない。
 
